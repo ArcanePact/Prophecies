@@ -1,0 +1,122 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 01:51-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/prophecies.c:29
+#, c-format
+msgid ""
+"The game for two players 'Prophecies' designed by Andy Juell\n"
+"\n"
+"How to play:\n"
+"Take turns marking empty cells with either a number or an 'X'.\n"
+"Each number is a kind of prophecy: a prediction of how many numbers will "
+"eventually appear in that row or column.\n"
+" The smallest usable number is 1, and the largest is the length of the row "
+"or column (whichever is larger).\n"
+"An 'X' simply fills up a spot, ensuring no number appears there.\n"
+"No number can appear twice in a given row or column.\n"
+"If a cell becomes impossible to fill, it is automatically marked with an "
+"'X'.\n"
+"Play until the board is full.\n"
+"Whoever made the correct prophecy is awarded amount of points equal to a "
+"prophecy number.\n"
+"Whoever scores more points is the winner. A tie counts as a second‐player "
+"win.\n"
+"\n"
+"How to use:\n"
+"Start by running: prophecies [size <2-9> <2-9>] [options]\n"
+"Use arrow keys or 'wasd' to move cursor.\n"
+"\n"
+"Options:\n"
+"size <2-9> <2-9> -- amount of rows and columns (6 X 6 by default)\n"
+"--ai -- play against AI\n"
+"--inverse -- special game mode where you need to predict an amount of X's "
+"instead of numbers\n"
+"--creeper -- replaces playing board with a creeper head\n"
+"--rm-highlight -- removes highlight of correct prophecies at the end of the "
+"game\n"
+msgstr ""
+
+#: src/prophecies.c:54
+#, c-format
+msgid "--size argument must be followed with two integers. Got zero instead.\n"
+msgstr ""
+
+#: src/prophecies.c:60
+#, c-format
+msgid ""
+"First argument of --size must be a number from 2 to 9. Got %s instead.\n"
+msgstr ""
+
+#: src/prophecies.c:64
+#, c-format
+msgid "--size argument must be followed with two integers. Got one instead.\n"
+msgstr ""
+
+#: src/prophecies.c:70
+#, c-format
+msgid ""
+"Second argument of --size must be a number from 2 to 9. Got %s instead.\n"
+msgstr ""
+
+#: src/prophecies.c:83
+#, c-format
+msgid "Unknown argument %s. Use --help to see available arguments.\n"
+msgstr ""
+
+#: src/prophecies.c:109
+#, c-format
+msgid ""
+"Your terminal size is too small to play the game. Try choosing a smaller "
+"size with --size argument or scaling terminal's window.\n"
+msgstr ""
+
+#: src/prophecies.c:115
+#, c-format
+msgid ""
+"Your terminal does not support color. Unfortunately, you won't be able to "
+"play the game without them.\n"
+msgstr ""
+
+#: src/prophecies.c:230
+msgid "No number can appear twice in a given row or column."
+msgstr ""
+
+#: src/prophecies.c:310
+msgid "   First player won!"
+msgstr ""
+
+#: src/prophecies.c:312
+msgid "   You won!"
+msgstr ""
+
+#: src/prophecies.c:316
+msgid "   Second player won!"
+msgstr ""
+
+#: src/prophecies.c:318
+msgid "   AI won."
+msgstr ""
+
+#: src/libprophecies.c:134
+msgid "First player's turn."
+msgstr ""
+
+#: src/libprophecies.c:139
+msgid "Second player's turn."
+msgstr ""
