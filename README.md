@@ -45,5 +45,10 @@ Reboot your system.
 
 ```bash
 hsh -v --initroot-only
-gear -v --hasher -- hsh --lazy-cleanup
+gear -v --hasher -- hsh --lazy-cleanup --no-sisyphus-check
+hsh -v --lazy-cleanup --no-sisyphus-check ~/hasher/repo/SRPMS.hasher/prophecies-0.0.1-alt1.src.rpm
+su -
+apt-get install /home/username/hasher/repo/x86_64/RPMS.hasher/libprophecies-0.0.1-alt1.x86_64.rpm
+apt-get install /home/username/hasher/repo/x86_64/RPMS.hasher/prophecies-0.0.1-alt1.x86_64.rpm
+
 ```
