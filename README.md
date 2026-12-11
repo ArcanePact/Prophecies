@@ -1,6 +1,6 @@
-## Prophecies
+# Prophecies
 This is the game for two players 'Prophecies' designed by Andy Juell
-# How to Play
+## How to Play
 Take turns marking empty cells with either a number or an 'X'.
 
 Each number is a kind of prophecy: a prediction of how many numbers will eventually 
@@ -20,14 +20,30 @@ Whoever made the correct prophecy is awarded amount of points equal to a prophec
 
 Whoever scores more points is the winner. A tie counts as a second‐player win.
 
-# How to Use
+## How to Use
 Start by running: prophecies [ size <2-9> <2-9> ] [ options ]
 
 Use arrow keys or 'wasd' to move cursor.
 
-# Options
+## Options
 - *--size* <2-9> <2-9> -- amount of rows and columns (6 X 6 by default)
 - *--ai* -- play against AI
 - *--inverse* -- special game mode where you need to predict an amount of X's instead of numbers
 - *--creeper* -- replaces playing board with a creeper head
 - *--rm-highlight* -- removes highlight of correct prophecies at the end of the game
+
+## Installation
+
+```bash
+su -
+apt-get install hesher
+hasher-useradd username
+apt-get install gear
+```
+
+Reboot your system.
+
+```bash
+hsh -v --initroot-only
+gear -v --hasher -- hsh --lazy-cleanup
+```

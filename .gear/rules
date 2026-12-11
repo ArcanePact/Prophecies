@@ -1,1 +1,2 @@
-tar: .
+tar.gz: .
+spec: .gear/prophecies.spec
